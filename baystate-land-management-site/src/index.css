@@ -1,0 +1,282 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #f5f7f2;
+  background: #101513;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #101513;
+  color: #f5f7f2;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.site-shell {
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  background:
+    linear-gradient(rgba(10, 18, 14, 0.65), rgba(10, 18, 14, 0.82)),
+    radial-gradient(circle at top left, rgba(70, 120, 72, 0.25), transparent 30%),
+    #101513;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(42, 74, 44, 0.24), rgba(16, 21, 19, 0.12) 45%, rgba(0, 0, 0, 0.35));
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1.4fr 0.8fr;
+  padding: 5rem 0;
+}
+
+.eyebrow,
+.section-label {
+  display: inline-block;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(50, 101, 60, 0.28);
+  color: #c5dfc5;
+  border: 1px solid rgba(117, 162, 120, 0.25);
+  font-size: 0.88rem;
+  margin-bottom: 1rem;
+}
+
+.brand-logo {
+  width: 220px;
+  margin: 0 0 1.25rem 0;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.04);
+  padding: 0.75rem;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.hero h1,
+.section h2 {
+  margin: 0;
+  line-height: 1.05;
+  font-size: clamp(2.5rem, 6vw, 4.8rem);
+  max-width: 12ch;
+}
+
+.hero p,
+.section p,
+.card p,
+.quote-form input,
+.quote-form textarea,
+.hero-card li {
+  color: #cfd7cf;
+}
+
+.hero p {
+  max-width: 48rem;
+  font-size: 1.15rem;
+  margin: 1.25rem 0 0;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  padding: 0.95rem 1.25rem;
+  font-weight: 700;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background: #426f3e;
+  color: white;
+}
+
+.btn-secondary {
+  background: transparent;
+  border-color: rgba(255,255,255,0.18);
+}
+
+.full {
+  width: 100%;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.hero-tags span,
+.pill {
+  padding: 0.65rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: #d7dfd7;
+}
+
+.hero-card,
+.card,
+.visual-box,
+.quote-form {
+  border-radius: 24px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.04);
+  box-shadow: 0 14px 40px rgba(0,0,0,0.18);
+}
+
+.hero-card {
+  padding: 1.5rem;
+  align-self: center;
+}
+
+.hero-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.hero-card p {
+  margin-top: 0;
+}
+
+.hero-card ul {
+  margin: 1rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.section {
+  padding: 4.5rem 0;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+  margin-top: 2rem;
+}
+
+.card {
+  padding: 1.4rem;
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 0.6rem;
+  font-size: 1.2rem;
+}
+
+.alt-section {
+  background: rgba(255,255,255,0.02);
+  border-top: 1px solid rgba(255,255,255,0.05);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.check-list {
+  margin: 1.25rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.check-list li {
+  margin-bottom: 0.6rem;
+}
+
+.visual-box {
+  padding: 1.5rem;
+  min-height: 100%;
+}
+
+.visual-top {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.pill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.quote-form {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1.4rem;
+}
+
+.quote-form input,
+.quote-form textarea {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(0,0,0,0.16);
+  font: inherit;
+}
+
+.quote-form textarea {
+  resize: vertical;
+}
+
+@media (max-width: 900px) {
+  .hero-grid,
+  .split-grid,
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 0;
+  }
+
+  .hero h1,
+  .section h2 {
+    max-width: none;
+  }
+}
